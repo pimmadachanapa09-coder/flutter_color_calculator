@@ -121,3 +121,12 @@ app.*.symbols
 !**/ios/**/default.perspectivev3
 !/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
 !/dev/ci/**/Gemfile.lock
+# Local IDE and machine files
+*.iml
+*.ipr
+*.iws
+.idea/
+.DS_Store
+
+# Rendered previews used while checking the PDF guide
+output/pdf/guide-page-*.png
